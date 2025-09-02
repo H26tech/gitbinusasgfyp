@@ -1,0 +1,6 @@
+DESKRIPSI
+    panjang ← 10
+    lebar ← 5
+    luas ← panjang * lebar
+    TULIS "Luas persegi panjang = ", luas
+SELESAI
